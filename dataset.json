@@ -1,0 +1,12 @@
+[
+  { "text": "The research suggests that regular exercise improves cognitive function and overall well-being.", "label": "Human" },
+  { "text": "As an AI language model, I can provide information on various topics including science and history.", "label": "AI" },
+  { "text": "I think we should head to the park after finishing the homework assignments for today.", "label": "Human" },
+  { "text": "It is important to note that the data indicates a significant increase in global temperatures.", "label": "AI" },
+  { "text": "Furthermore, the analysis reveals that the core components are functioning within normal parameters.", "label": "AI" },
+  { "text": "My grandmother used to make the best strawberry jam every winter when the sun went down.", "label": "Human" },
+  { "text": "The implementation of the new policy resulted in a diverse range of outcomes for the community.", "label": "AI" },
+  { "text": "Can you believe how beautiful the sunset was yesterday evening at the beach?", "label": "Human" },
+  { "text": "In conclusion, the study highlights the necessity of further investigation into renewable energy.", "label": "AI" },
+  { "text": "I was just walking down the street when I saw a cat wearing a tiny little hat.", "label": "Human" }
+]

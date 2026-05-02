@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ghost-white: #FFF5F7;
+  --color-electric-indigo: #D946EF;
+  --color-emerald-green: #10B981;
+  --color-sunset-orange: #F59E0B;
+  --color-vibrant-purple: #9333EA;
+  --color-v
+  ibrant-pink: #EC4899;
+}
+
+@layer base {
+  body {
+    @apply bg-ghost-white text-slate-800 font-sans antialiased;
+  }
+}
+
+.glass-card {
+  @apply bg-white/90 backdrop-blur-xl border border-pink-100 shadow-2xl;
+}
+
+.tab-active {
+  @apply border-b-4 border-vibrant-purple text-vibrant-purple font-black;
+}
+
+.bg-gradient-pink-purple {
+  background: linear-gradient(135deg, #EC4899 0%, #9333EA 100%);
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-pink-500 to-purple-600;
+}
